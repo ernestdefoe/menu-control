@@ -66,11 +66,21 @@ final class PreviewUser extends User
         return false;
     }
 
+    /**
+     * Never writes, so never false (Eloquent's "event cancelled" result).
+     *
+     * @return int
+     */
     protected function incrementOrDecrement($column, $amount, $extra, $method)
     {
         return 0;
     }
 
+    /**
+     * Never writes, so never false (Eloquent's "event cancelled" result).
+     *
+     * @return int
+     */
     protected function incrementOrDecrementEach(array $columns, array $extra, string $method)
     {
         return 0;
