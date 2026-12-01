@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\MenuControl;
+namespace ErnestDefoe\MenuControl;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 

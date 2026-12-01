@@ -30,12 +30,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\MenuControl\\": "src/"
-        }
+            "ErnestDefoe\\MenuControl\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\MenuControl\\Tests\\": "tests/"
+            "ErnestDefoe\\MenuControl\\Tests\\": "tests/"
         }
     },
     "extra": {

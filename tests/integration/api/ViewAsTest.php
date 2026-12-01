@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\MenuControl\Tests\integration\api;
+namespace ErnestDefoe\MenuControl\Tests\integration\api;
 
 use Flarum\Group\Group;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;

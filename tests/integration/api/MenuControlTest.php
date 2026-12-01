@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\MenuControl\Tests\integration\api;
+namespace ErnestDefoe\MenuControl\Tests\integration\api;
 
-use Ernestdefoe\MenuControl\LegacyImport;
-use Ernestdefoe\MenuControl\MenuConfig;
+use ErnestDefoe\MenuControl\LegacyImport;
+use ErnestDefoe\MenuControl\MenuConfig;
 use Flarum\Group\Group;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;

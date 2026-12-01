@@ -1,8 +1,8 @@
 <?php
 
-use Ernestdefoe\MenuControl\Api\PreviewUser;
-use Ernestdefoe\MenuControl\Api\ViewAsController;
-use Ernestdefoe\MenuControl\MenuConfig;
+use ErnestDefoe\MenuControl\Api\PreviewUser;
+use ErnestDefoe\MenuControl\Api\ViewAsController;
+use ErnestDefoe\MenuControl\MenuConfig;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema;

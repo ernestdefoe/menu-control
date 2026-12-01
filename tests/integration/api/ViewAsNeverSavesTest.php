@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\MenuControl\Tests\integration\api;
+namespace ErnestDefoe\MenuControl\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\MenuControl\Api\PreviewUser;
+use ErnestDefoe\MenuControl\Api\PreviewUser;
 use Flarum\Api\Resource\UserResource;
 use Flarum\Api\Schema;
 use Flarum\Extend;

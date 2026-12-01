@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\MenuControl\Api\PreviewUser;
+use ErnestDefoe\MenuControl\Api\PreviewUser;
 use Illuminate\Database\Schema\Builder;
 use Psr\Log\LoggerInterface;
 

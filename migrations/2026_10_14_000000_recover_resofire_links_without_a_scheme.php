@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\MenuControl\LegacyImport;
+use ErnestDefoe\MenuControl\LegacyImport;
 use Flarum\Settings\DatabaseSettingsRepository;
 use Flarum\Settings\SettingsRepositoryInterface;
 use Illuminate\Database\Schema\Builder;

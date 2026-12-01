@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\MenuControl\Api;
+namespace ErnestDefoe\MenuControl\Api;
 
 use Flarum\Api\Client;
 use Flarum\Group\Group;
