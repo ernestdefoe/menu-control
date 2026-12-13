@@ -27,9 +27,11 @@ A [Flarum 2](https://flarum.org) extension that gives you full control of the fo
 
 ```sh
 composer require ernestdefoe/menu-control
+php flarum extension:enable ernestdefoe-menu-control
+php flarum cache:clear
 ```
 
-Then enable **Menu Control** in your admin panel.
+Enabling runs its migrations; you can enable **Menu Control** in the admin panel instead of with the command.
 
 ## Updating
 
