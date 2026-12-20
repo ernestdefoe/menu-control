@@ -7,7 +7,7 @@
   position: absolute;
   width: 1024px;
   height: 768px;
-  left: -10000px;
+  inset-inline-start: -10000px;
   top: 0;
   border: 0;
   visibility: hidden;
@@ -63,7 +63,8 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 4px 4px 4px 0;
+  padding-block: 4px;
+  padding-inline: 0 4px;
   min-height: 40px;
 }
 
@@ -147,7 +148,8 @@
 }
 
 .MenuControl-details {
-  padding: 12px 14px 14px 40px;
+  padding-block: 12px 14px;
+  padding-inline: 40px 14px;
   border-top: 1px solid var(--control-bg);
 }
 
@@ -370,6 +372,6 @@
   }
 
   .MenuControl-details {
-    padding-left: 14px;
+    padding-inline-start: 14px;
   }
 }
