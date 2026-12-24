@@ -14,13 +14,15 @@
 
   // A long list scrolls inside the sidebar, by wheel, touch and keyboard
   // focus, with no bar. (With "follow the page", the page scrolls it instead.)
+  // No `overscroll-behavior: contain`: Chrome applies it even when the list is
+  // short and has nothing to scroll, so the page stood still under the mouse.
+  // At the end of a long list the page goes on scrolling, as anywhere else.
   .Page-sidebar > .MenuControl--sticky:not(.MenuControl--follow) {
     max-height: ~"calc(100vh - var(--menu-control-top) - var(--menu-control-bottom, 20px))";
     // A bar would also take its width from this box, while the nav inside is
     // sized to the whole column, so it overflowed sideways and a second bar
     // appeared.
     overflow: hidden auto;
-    overscroll-behavior: contain;
     scrollbar-width: none;
 
     &::-webkit-scrollbar {
