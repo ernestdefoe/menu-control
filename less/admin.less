@@ -227,8 +227,9 @@
   grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
   gap: 4px;
   max-height: 232px;
+  // No `overscroll-behavior: contain`: after a search a short grid has nothing
+  // to scroll, and Chrome then stopped the admin page under the pointer.
   overflow-y: auto;
-  overscroll-behavior: contain;
 }
 
 .MenuControl-pickerIcon {
